@@ -5,4 +5,4 @@ What to do to make a new component
 3. In the same file, under export default, add the component name in components:
 (eg. Mapbox,
      Sanskriti)
-4. Add it as a tag under <template> (The most basic way is to just say '<Sanskriti></Sanskriti>')
+4. Add it as a tag under <template> (The most basic way is to just say `<Sanskriti></Sanskriti>`)
